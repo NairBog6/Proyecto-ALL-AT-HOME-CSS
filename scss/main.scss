@@ -1,8 +1,16 @@
-// 1. Configuración y utilidades
-@import 'variables';
-@import 'mixins';
-// 2. Estilos base
-@import 'base';
-// 3. Estructura y componentes
-@import 'layout';
-@import 'components';
+// 1. Utilities (variables y animaciones primero)
+@import 'utilities/variables';
+@import 'utilities/keyframes';
+// 2. Base (estilos generales del body y tipografías)
+@import 'base/reset';
+@import 'base/tipografia';
+// 3. Layout (estructura de la página)
+@import 'layout/header';
+@import 'layout/nav';
+@import 'layout/secciones';
+@import 'layout/footer';
+// 4. Components (elementos reutilizables)
+@import 'components/cards';
+@import 'components/buttons';
+@import 'components/forms';
+@import 'components/images';

@@ -1,0 +1,10 @@
+.hero,
+.seccion-contenido,
+.seccion-destacados {
+  background-color: $color-blanco;
+  border-radius: 8px;
+  padding: 2.5rem 2rem;
+}
+.animate__animated {
+  --animate-duration: 400ms;
+}

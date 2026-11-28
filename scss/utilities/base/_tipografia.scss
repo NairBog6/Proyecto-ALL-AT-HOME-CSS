@@ -1,0 +1,17 @@
+.titulo-principal {
+  font-size: 2.2rem;
+  color: $color-primario;
+  margin-bottom: 1rem;
+  animation: fadeInSlide 350ms ease-out both;
+}
+.subtitulo {
+  font-size: 1.5rem;
+  color: $color-secundario;
+  margin-bottom: 1.2rem;
+}
+.parrafo-destacado {
+  font-size: 1.1rem;
+  color: $color-texto-secundario;
+  margin-bottom: 1.5rem;
+  max-width: 700px;
+}

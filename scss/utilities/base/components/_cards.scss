@@ -1,0 +1,19 @@
+.card {
+  background-color: $color-fondo;
+  border: 1px solid $color-secundario;
+  border-radius: 6px;
+  transition: transform 0.2s ease;
+  &:hover {
+    transform: translateY(-3px);
+  }
+  h3 {
+    color: $color-primario;
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+  p {
+    color: $color-texto-secundario;
+    font-size: 0.95rem;
+    margin-bottom: 0;
+  }
+}

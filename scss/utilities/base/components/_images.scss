@@ -1,0 +1,10 @@
+.navbar-brand img {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+.seccion-contenido img {
+  border: 1px solid $color-secundario;
+}
+.imagen-about {
+  max-height: 380px;
+  object-fit: cover;
+}

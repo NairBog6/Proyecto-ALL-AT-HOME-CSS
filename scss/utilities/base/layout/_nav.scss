@@ -1,0 +1,21 @@
+.navbar {
+  background-color: $color-primario !important;
+  padding: 1rem 0;
+  .navbar-brand {
+    color: $color-blanco !important;
+    font-weight: 700;
+    font-size: 1.4rem;
+  }
+  .nav-link {
+    color: $color-fondo !important;
+    font-weight: 600;
+    transition: color 0.2s ease;
+    &:hover,
+    &.active {
+      color: $color-secundario !important;
+    }
+  }
+}
+.navbar-toggler {
+  border-color: $color-secundario;
+}

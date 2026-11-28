@@ -1,0 +1,9 @@
+# Archivos de mapa generados por el compilador de Sass
+*.css.map
+*.map
+# Editor y sistema operativo
+.vscode/
+.DS_Store
+Thumbs.db
+# Dependencias (si usás npm)
+node_modules/
